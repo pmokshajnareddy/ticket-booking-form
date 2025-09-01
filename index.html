@@ -1,0 +1,96 @@
+<html>
+<head>
+      <title> forms_task </title>
+</head>
+<body style="background-color:pink;color:red">
+<h1> <b>Ticket booking form <b></h1>
+<form action="" method="post">
+      <label> fullname: </label>
+      <input type="text" id="textbox" name="box1" size="40"required>
+<br>
+<br>
+      <label> email id: </label>
+      <input type="email" id="emailid" name="box2" required>
+<br>
+<br>
+      <label> phone number: </label>
+      <input type="tel" id="cellnum" name="box3" maxlength="10" required>
+<br>
+<br>
+      <label> offer-code: </label>
+      <input type="text" id="offer" name="box4" disabled>
+<br>
+<br>
+      <label> set password: </label>
+      <input type="password" id="password" name="box5" maxlength="5" required>
+<br>
+<br>
+      <label> ticket-id: </label>
+      <input type="text" id="ticket" name="box6" value="TK145F" readonly>
+<br>
+<br>
+      <label> FROM: </label>
+      <input type="text" id="bording" name="box7" required>
+<br>
+<br>
+      <label> TO: </label>
+      <input type="text" id="departure" name="box8" required>
+<br>
+<br>
+      <label> journey date: </label>
+      <input type="date" id="boardind date" name="box9" required>
+<br>
+<br>
+      <label> Gender: </label> <br>
+      <input type="radio" id="radiobox1" name="group1" required>male
+      <br>
+      <input type="radio" id="radiobox2" name="group1" required>female
+      <br>
+      <input type="radio" id="radiobox3" name="group1" required>others
+<br>
+<br>
+      <label> food: </label> <br>
+      <input type="checkbox" id="check1" name="group1">dosa <br>
+      <input type="checkbox" id="check2" name="group1">idli <br>
+      <input type="checkbox" id="check3" name="group1">chapathi <br>
+      <input type="checkbox" id="check4" name="group1">rice and rasam <br>
+<br>
+<br>
+      <label> journey type: </label> <br>
+      <input type="radio" id="radiobox1" name="group1" required>one way <br>
+      <input type="radio" id="radiobox2" name="group1" required>round trip <br>
+<br>
+<br>
+      <label> class: </label>
+      <select id="dropdown" name="class">
+      <option>-----select class-----</option>
+      <option> AC sleeper </option>
+      <option> NON-AC sleeper </option>
+      <option> semi sleeper </option>
+      </select>
+<br>
+<br>
+      <label> number of tickets: </label>
+      <input type="number" id="number of people" name="box10" min="1" max="5"required>
+<br>
+<br>
+      <label> address(optional): </label>
+      <textarea id="address" name="box11" rows="6"> </textarea>
+<br>
+<br>
+      <label> address(optional): </label>
+      <input type="text" id="address" name="box13">
+<br>
+<br>
+      <label> preferred time: </label>
+      <input type="time" id="select time" name="box12" required>
+
+<br>
+<br>
+      <input type="submit" value="submit the form">
+<br>
+<br>
+      <input type="reset">
+</form>
+</body>
+</html>
